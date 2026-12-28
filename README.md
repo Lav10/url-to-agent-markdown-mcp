@@ -1,6 +1,7 @@
 # URL to Agent Markdown MCP
 
 [![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
+[![Listed on AllMCPs](https://allmcps.com/api/badge/url-to-agent-markdown?style=directory)](https://allmcps.com/mcp/url-to-agent-markdown?verify=33b2185e-8b2f-488f-9707-e8598cd4f30f)
 
 Convert 1–10 public HTTP(S) pages to Markdown through the [Apify URL to Agent Markdown Actor](https://apify.com/encouraged_offspring/url-to-agent-markdown). Use it from Claude Desktop, Claude Code, Cursor, or another stdio-compatible MCP client.
 
