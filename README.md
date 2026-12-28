@@ -56,5 +56,5 @@ This MCP wrapper has no separate fee. Your Apify account is used to call the Act
 ## Links
 
 - [Apify Actor](https://apify.com/encouraged_offspring/url-to-agent-markdown)
-- [Source repository](https://github.com/Lav10/apify_agentic_factory/tree/main/mcp/url-to-agent-markdown-mcp)
+- [Source repository](https://github.com/Lav10/url-to-agent-markdown-mcp)
 - [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Lav10%2Furl-to-agent-markdown-mcp)
