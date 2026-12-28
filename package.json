@@ -1,0 +1,42 @@
+{
+  "name": "url-to-agent-markdown-mcp",
+  "version": "0.1.2",
+  "description": "MCP server for converting 1–10 public web pages to Markdown through the Apify URL to Agent Markdown Actor.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "url-to-agent-markdown-mcp": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test index.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "mcp",
+    "apify",
+    "url-to-markdown",
+    "webpage-to-markdown",
+    "html-to-markdown",
+    "markdown",
+    "web-scraping",
+    "rag",
+    "llm",
+    "agents"
+  ],
+  "mcpName": "io.github.Lav10/url-to-agent-markdown-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lav10/url-to-agent-markdown-mcp.git"
+  },
+  "homepage": "https://apify.com/encouraged_offspring/url-to-agent-markdown",
+  "bugs": {
+    "url": "https://github.com/Lav10/url-to-agent-markdown-mcp/issues"
+  }
+}
