@@ -1,5 +1,7 @@
 # URL to Agent Markdown MCP
 
+[![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
+
 Convert 1–10 public HTTP(S) pages to Markdown through the [Apify URL to Agent Markdown Actor](https://apify.com/encouraged_offspring/url-to-agent-markdown). Use it from Claude Desktop, Claude Code, Cursor, or another stdio-compatible MCP client.
 
 ## Requirements
@@ -42,7 +44,7 @@ Example request:
 
 ## Billing
 
-The Actor uses Apify pay-per-event pricing. The current listing describes `$0.00030` per successful page plus `$0.00005` per run on the free Apify plan; paid plan tiers may show a lower page-event price. Check the [live Store pricing](https://apify.com/encouraged_offspring/url-to-agent-markdown) before use. Failed page events are not charged. Set an appropriate maximum run charge in Apify before sending a batch.
+Apify currently includes up to 25,000 converted pages per month on its Free plan and lists `$0.20` per 1,000 successful pages on paid plans. Failed page events are not charged. Pricing and plan allowances can change; check the [live Store pricing](https://apify.com/encouraged_offspring/url-to-agent-markdown/pricing) before use. Set an appropriate maximum run charge in Apify before sending a batch.
 
 This MCP wrapper has no separate fee. Your Apify account is used to call the Actor.
 
