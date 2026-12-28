@@ -44,7 +44,7 @@ Example request:
 
 ## Billing
 
-Apify currently includes up to 25,000 converted pages per month on its Free plan and lists `$0.20` per 1,000 successful pages on paid plans. Failed page events are not charged. Pricing and plan allowances can change; check the [live Store pricing](https://apify.com/encouraged_offspring/url-to-agent-markdown/pricing) before use. Set an appropriate maximum run charge in Apify before sending a batch.
+The current page event prices are `$0.30` per 1,000 successful pages on Free, `$0.27` on Starter, `$0.24` on Scale, and `$0.21` on Business. A regular Actor run also has a `$0.00005` Actor Start event. The Free plan includes `$5` of monthly usage credit (about 16,666 page events before start fees). Failed page events are not charged. Pricing and plan allowances can change; check the [live Store pricing](https://apify.com/encouraged_offspring/url-to-agent-markdown/pricing) before use. Set an appropriate maximum run charge in Apify before sending a batch.
 
 This MCP wrapper has no separate fee. Your Apify account is used to call the Actor.
 
