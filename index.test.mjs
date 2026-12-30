@@ -35,10 +35,10 @@ test("tools/call posts to the Actor with a bearer token, not in the URL", async 
   assert.deepEqual(JSON.parse(seen.init.body), { urls: ["https://example.com/"] });
 });
 
-test("rejects non-http URLs and more than 10 URLs before any network call", async () => {
+test("rejects non-http URLs and more than 100 URLs before any network call", async () => {
   assert.throws(() => validateUrls(["file:///etc/passwd"]), /only http/);
-  assert.throws(() => validateUrls(Array.from({ length: 11 }, (_, i) => `https://e.com/${i}`)), /1 to 10/);
-  assert.throws(() => validateUrls([]), /1 to 10/);
+  assert.throws(() => validateUrls(Array.from({ length: 101 }, (_, i) => `https://e.com/${i}`)), /1 to 100/);
+  assert.throws(() => validateUrls([]), /1 to 100/);
 });
 
 test("missing token returns a tool error, not a crash", async () => {
