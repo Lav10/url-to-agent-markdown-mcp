@@ -1,7 +1,7 @@
 {
   "name": "url-to-agent-markdown-mcp",
-  "version": "0.1.2",
-  "description": "MCP server for converting 1–10 public web pages to Markdown through the Apify URL to Agent Markdown Actor.",
+  "version": "0.1.3",
+  "description": "MCP server for converting up to 100 public web pages per call to Markdown through the Apify URL to Agent Markdown Actor.",
   "type": "module",
   "main": "index.mjs",
   "bin": {

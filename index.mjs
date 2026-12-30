@@ -6,12 +6,12 @@ import { createInterface } from "node:readline";
 
 export const ACTOR_ID = "encouraged_offspring~url-to-agent-markdown";
 export const PROTOCOL_VERSION = "2024-11-05";
-export const SERVER_INFO = { name: "url-to-agent-markdown", version: "0.1.2" };
+export const SERVER_INFO = { name: "url-to-agent-markdown", version: "0.1.3" };
 
 export const TOOL = {
   name: "url_to_agent_markdown",
   description:
-    "Fetch 1 to 10 public HTTP(S) web pages and return clean Markdown for LLM agents. Each successful page is billed by the Actor (pay-per-event).",
+    "Fetch up to 100 public HTTP(S) web pages per call and return clean Markdown for LLM agents. Each successful page is billed by the Actor (pay-per-event).",
   inputSchema: {
     type: "object",
     properties: {
@@ -19,7 +19,7 @@ export const TOOL = {
         type: "array",
         items: { type: "string" },
         minItems: 1,
-        maxItems: 10,
+        maxItems: 100,
         description: "Public HTTP(S) page URLs.",
       },
     },
@@ -29,8 +29,8 @@ export const TOOL = {
 };
 
 export function validateUrls(urls) {
-  if (!Array.isArray(urls) || urls.length < 1 || urls.length > 10) {
-    throw new Error("urls must be an array of 1 to 10 strings");
+  if (!Array.isArray(urls) || urls.length < 1 || urls.length > 100) {
+    throw new Error("urls must be an array of 1 to 100 strings");
   }
   for (const u of urls) {
     if (typeof u !== "string") throw new Error("each url must be a string");
